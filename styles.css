@@ -1,0 +1,66 @@
+/* GENERAL PAGE STYLE */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+header h2 {
+    margin: 5px;
+    font-weight: normal;
+}
+
+/* IMAGE */
+.menu-image img {
+    width: 60%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* TABLE */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+}
+
+/* STRIPED ROWS */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #ddd;
+    font-size: 14px;
+}
